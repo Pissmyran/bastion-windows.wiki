@@ -4,11 +4,11 @@ Tillbaka till [Home](Home).
 
 ## Canonical dokument
 
-- **[Kom igång](https://github.com/pissmyran/bastion_windows/blob/main/docs/kom-igang.md)**
-- **[Arkitektur](https://github.com/pissmyran/bastion_windows/blob/main/docs/arkitektur.md)**
-- **[Drift och verifiering](https://github.com/pissmyran/bastion_windows/blob/main/docs/drift.md)**
-- **[Synkformat](https://github.com/pissmyran/bastion_windows/blob/main/docs/synkformat.md)**
-- **[Release](https://github.com/pissmyran/bastion_windows/blob/main/docs/release.md)**
+- **[Getting started](https://github.com/pissmyran/bastion_windows/blob/main/docs/getting-started.md)**
+- **[Architecture](https://github.com/pissmyran/bastion_windows/blob/main/docs/architecture.md)**
+- **[Operations](https://github.com/pissmyran/bastion_windows/blob/main/docs/operations.md)**
+- **[Sync format](https://github.com/pissmyran/bastion_windows/blob/main/docs/sync-format.md)**
+- **[Releases](https://github.com/pissmyran/bastion_windows/blob/main/docs/release.md)**
 
 ## Samarbete
 

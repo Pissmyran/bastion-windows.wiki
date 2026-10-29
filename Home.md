@@ -1,6 +1,6 @@
 # bastion_windows
 
-**Dokumentation:** [pissmyran.github.io/bastion_windows](https://pissmyran.github.io/bastion_windows/)
+**Documentation:** [pissmyran.github.io/bastion_windows](https://pissmyran.github.io/bastion_windows/)
 
 ## Ingångar
 
